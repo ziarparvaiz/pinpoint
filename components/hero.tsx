@@ -46,7 +46,7 @@ export function Hero({ onCtaClick }: HeroProps) {
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </button>
             <Link
-              href="https://github.com"
+              href="https://github.com/ziarparvaiz/pinpoint"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-8 py-3 text-base font-medium text-ink-primary transition-all duration-200 hover:bg-white/[0.08] hover:border-white/15 active:scale-[0.98]"

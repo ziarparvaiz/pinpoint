@@ -34,7 +34,7 @@ export function Footer() {
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
               <Link
-                href="https://github.com"
+                href="https://github.com/ziarparvaiz/pinpoint"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-8 py-3 text-base font-medium text-ink-primary transition-all duration-200 hover:bg-white/[0.08] hover:border-white/15 active:scale-[0.98]"
@@ -58,16 +58,16 @@ export function Footer() {
           </div>
           <div className="flex items-center gap-5 text-xs text-ink-muted">
             <Link
-              href="https://twitter.com/paborji"
+              href="https://x.com/ziarparvaiz"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-1.5 hover:text-ink-primary transition-colors"
             >
               <Twitter className="h-3.5 w-3.5" />
-              @paborji
+              @ziarparvaiz
             </Link>
             <Link
-              href="https://github.com"
+              href="https://github.com/ziarparvaiz/pinpoint"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-1.5 hover:text-ink-primary transition-colors"

@@ -38,7 +38,7 @@ export function Nav({ onCtaClick }: NavProps) {
 
         <div className="flex items-center gap-2 sm:gap-3">
           <Link
-            href="https://github.com"
+            href="https://github.com/ziarparvaiz/pinpoint"
             target="_blank"
             rel="noreferrer"
             aria-label="GitHub"
